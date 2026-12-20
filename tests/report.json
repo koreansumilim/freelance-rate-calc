@@ -1,0 +1,368 @@
+{
+  "generated_at": "2026-12-21T04:37:34.522104+09:00",
+  "today": "2026-12-21",
+  "deploy_url": "https://koreansumilim.github.io/freelance-rate-calc/",
+  "passed": 57,
+  "failed": 0,
+  "total": 57,
+  "metrics": {
+    "desktop_landing": {
+      "docScrollWidth": 1280,
+      "innerWidth": 1280,
+      "offenders": []
+    },
+    "mobile_landing": {
+      "docScrollWidth": 390,
+      "innerWidth": 390,
+      "offenders": []
+    },
+    "console_errors": [],
+    "page_errors": [],
+    "external_requests": [],
+    "failed_requests": []
+  },
+  "results": [
+    {
+      "id": "static.root",
+      "name": "index.html HTTP 200 text/html",
+      "ok": true,
+      "detail": "200 text/html 35514b"
+    },
+    {
+      "id": "static.styles.css",
+      "name": "styles.css HTTP 200 (css)",
+      "ok": true,
+      "detail": "200 text/css 21826b"
+    },
+    {
+      "id": "static.app.js",
+      "name": "app.js HTTP 200 (javascript)",
+      "ok": true,
+      "detail": "200 text/javascript 17627b"
+    },
+    {
+      "id": "static.config.js",
+      "name": "config.js HTTP 200 (javascript)",
+      "ok": true,
+      "detail": "200 text/javascript 1640b"
+    },
+    {
+      "id": "static.robots.txt",
+      "name": "robots.txt HTTP 200 (text/plain)",
+      "ok": true,
+      "detail": "200 text/plain 97b"
+    },
+    {
+      "id": "static.sitemap.xml",
+      "name": "sitemap.xml HTTP 200 (xml)",
+      "ok": true,
+      "detail": "200 text/xml 295b"
+    },
+    {
+      "id": "static.nojekyll",
+      "name": ".nojekyll empty file",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.robots",
+      "name": "robots.txt Allow + Sitemap",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.sitemap",
+      "name": "sitemap.xml loc = deploy URL · lastmod 2026-12-21",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.title",
+      "name": "title에 Freelance Hourly Rate Calculator + 2026",
+      "ok": true,
+      "detail": "Freelance Hourly Rate Calculator (2026) — Reverse Your Target Income into Your True Rate"
+    },
+    {
+      "id": "seo.description",
+      "name": "meta description 150자 내외 + freelance/billable/tax 포함",
+      "ok": true,
+      "detail": "304자"
+    },
+    {
+      "id": "seo.canonical",
+      "name": "canonical = deploy URL",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.og",
+      "name": "OG title/description/url/image/type/locale",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.twitter",
+      "name": "twitter summary_large_image card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.verify_meta",
+      "name": "google-site-verification meta tag",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.lang",
+      "name": "html lang=en + robots index,follow",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.jsonld.faq",
+      "name": "JSON-LD FAQPage 10문항",
+      "ok": true,
+      "detail": "10"
+    },
+    {
+      "id": "seo.jsonld.app",
+      "name": "JSON-LD WebApplication + free offer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.faq_match",
+      "name": "화면 FAQ 10문항 ↔ JSON-LD 질문 완전 일치",
+      "ok": true,
+      "detail": "10 vs 10"
+    },
+    {
+      "id": "policy.updated",
+      "name": "POLICY 기준일 2026-12-21 · US SE tax 15.3% · SS wage base 184,500",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "policy.currencies",
+      "name": "통화 6종(USD/EUR/GBP/CAD/AUD/JPY)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "engine.rate_cases",
+      "name": "calcRate 독립 Python 대조 10케이스",
+      "ok": true,
+      "detail": "10/10"
+    },
+    {
+      "id": "engine.takehome_cases",
+      "name": "calcTakeHome 독립 Python 대조 6케이스",
+      "ok": true,
+      "detail": "6/6"
+    },
+    {
+      "id": "dom.default_rate",
+      "name": "기본값($70k·25%·$6k·15%·25h·48w) → 최소 시급 $98/hr",
+      "ok": true,
+      "detail": "$98/hr"
+    },
+    {
+      "id": "dom.default_badges",
+      "name": "배지: Quote-ready $100/hr · Day rate $780 · 25 hrs/wk × 48 wks",
+      "ok": true,
+      "detail": "Quote-ready $100/hr / Day rate $780 / 25 hrs/wk × 48 wks / Tax reserve 0.25%"
+    },
+    {
+      "id": "dom.default_breakdown",
+      "name": "내역: Revenue target $116,863 · Tax reserve $23,333 · Buffer $17,529 · 1,200 hrs",
+      "ok": true,
+      "detail": "Target take-home (after tax) / $70,000 / Tax reserve (25.0% on profit) / $23,333 / Business expenses / $6,000 / Profit buffer (15.0%) / $17,529 / Revenue target (pre-tax) / $116,863 / Billable hours per year / 1,200 hrs "
+    },
+    {
+      "id": "dom.default_note",
+      "name": "raw $97.39/hr → minimum $98/hr · quote-ready $100/hr",
+      "ok": true,
+      "detail": "Raw calculation: $97.39/hr → minimum $98/hr, quote-ready $100/hr. Never quote below the minimum."
+    },
+    {
+      "id": "dom.default_grid",
+      "name": "월 $9,739 · 주 $2,435 · 일 $780 · quote $100/hr",
+      "ok": true,
+      "detail": "Monthly revenue target $9,739 Weekly revenue target $2,435 Day rate (8 hrs) $780 Quote-ready rate $100/hr"
+    },
+    {
+      "id": "dom.reverse_default",
+      "name": "역산 기본 $100/hr → take-home $85,500 · 목표보다 $15,500 초과",
+      "ok": true,
+      "detail": "Revenue $120,000 − expenses $6,000 − tax $28,500 = take-home. It clears your target by $15,500."
+    },
+    {
+      "id": "dom.reverse_below",
+      "name": "$80/hr → take-home $67,500 · 목표보다 $2,500 부족 안내",
+      "ok": true,
+      "detail": "That is $2,500 short of your target — below your minimum rate of $98/hr."
+    },
+    {
+      "id": "dom.preset_starter",
+      "name": "New freelancer 프리셋 → $71/hr · quote $75",
+      "ok": true,
+      "detail": "$71/hr"
+    },
+    {
+      "id": "dom.preset_consultant",
+      "name": "Consultant 프리셋 → $207/hr",
+      "ok": true,
+      "detail": "$207/hr"
+    },
+    {
+      "id": "dom.reset",
+      "name": "Reset to example → $98/hr 복귀",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "dom.chip_target",
+      "name": "목표 $100k 칩 → $137/hr",
+      "ok": true,
+      "detail": "$137/hr"
+    },
+    {
+      "id": "dom.currency",
+      "name": "EUR 전환 → € 기호 표시",
+      "ok": true,
+      "detail": "€137/hr"
+    },
+    {
+      "id": "dom.guard_hours",
+      "name": "billable hours 0 입력 → 0.5로 보정되어 무한대·NaN 없음",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "dom.copy_summary",
+      "name": "Copy summary → 클립보드에 최소 $98/hr·quote $100/hr 포함",
+      "ok": true,
+      "detail": "My freelance rate — RateLadder | Take-home target: $70,000/yr | Tax rate: 25.0% · Expenses: $6,000 · Buffer: 15.0% | Billable hours: 25/wk × 48 wks = 1,200 hrs/yr | Rev"
+    },
+    {
+      "id": "dom.copy_link",
+      "name": "Copy link → income=80000·cur=USD 쿼리 포함 URL",
+      "ok": true,
+      "detail": "&income=80000&exp=6000&tax=25&hours=25&weeks=48&buffer=15&rate=100?cur=USD&income=80000&exp=6000&tax=25&hours=25&weeks=48&buffer=15&rate=100"
+    },
+    {
+      "id": "dom.query_restore",
+      "name": "공유 링크 진입 복원(GBP) → £56/hr · check-rate 75",
+      "ok": true,
+      "detail": "£56/hr"
+    },
+    {
+      "id": "promo.visible",
+      "name": "추천 상품 카드(ShopWidget Pack) 첫 화면 노출 · 활성 상태",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "promo.link",
+      "name": "CTA: https://standby76.gumroad.com/l/shop-widgets-pack · target=_blank · rel=noopener sponsored",
+      "ok": true,
+      "detail": "https://standby76.gumroad.com/l/shop-widgets-pack"
+    },
+    {
+      "id": "promo.copy",
+      "name": "카피: $12 one-time · 5 widgets · ShopWidget Pack",
+      "ok": true,
+      "detail": "💡 Freelancer side toolkit | Turn one-off client work into a product you sell while you sleep |  | ShopWidget Pack — 5 plug-and-play store widgets (countdown bar"
+    },
+    {
+      "id": "promo.below_form",
+      "name": "추천 카드가 입력 폼 카드 바로 아래(첫 화면 동선)",
+      "ok": true,
+      "detail": "form bottom=1519 promo y=1537"
+    },
+    {
+      "id": "promo.no_coupang",
+      "name": "영문 웹툴에 쿠팡 배너 없음 (coupang 문자열 0건)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "promo.disabled",
+      "name": "config promoCard enabled:false → 슬롯 숨김(off)·카드 없음",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "layout.desktop.landing",
+      "name": "desktop 초기 화면 가로 스크롤 0 (1280px)",
+      "ok": true,
+      "detail": "scrollWidth=1280 / inner=1280 / 넘침=0"
+    },
+    {
+      "id": "layout.desktop.faq_open",
+      "name": "desktop FAQ 모두 펼침 가로 스크롤 0",
+      "ok": true,
+      "detail": "scrollWidth=1280 / 넘침=0"
+    },
+    {
+      "id": "layout.mobile.landing",
+      "name": "mobile 초기 화면 가로 스크롤 0 (390px)",
+      "ok": true,
+      "detail": "scrollWidth=390 / inner=390 / 넘침=0"
+    },
+    {
+      "id": "layout.mobile.faq_open",
+      "name": "mobile FAQ 모두 펼침 가로 스크롤 0",
+      "ok": true,
+      "detail": "scrollWidth=390 / 넘침=0"
+    },
+    {
+      "id": "layout.mobile.rate",
+      "name": "모바일 기본 $98/hr · 추천 카드 노출",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "layout.mobile.result_overflow",
+      "name": "모바일 결과 영역 가로 스크롤 0",
+      "ok": true,
+      "detail": "scrollWidth=390"
+    },
+    {
+      "id": "layout.mobile.tap_target",
+      "name": "모바일 계산 버튼 높이 44px 이상",
+      "ok": true,
+      "detail": "44px"
+    },
+    {
+      "id": "runtime.console",
+      "name": "콘솔 에러 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "runtime.pageerror",
+      "name": "페이지 예외 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "runtime.external",
+      "name": "외부 네트워크 요청 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "runtime.failed",
+      "name": "리소스 로드 실패 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "preview.og",
+      "name": "OG 이미지 previews/og.png 생성 (1200×630)",
+      "ok": true,
+      "detail": "133228b"
+    }
+  ]
+}

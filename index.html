@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F6F7FE">
+  <title>Freelance Hourly Rate Calculator (2026) — Reverse Your Target Income into Your True Rate</title>
+  <meta name="description" content="Free freelance hourly rate calculator. Work backwards from your target take-home income: taxes (incl. 15.3% US self-employment tax), business expenses, profit buffer and real billable hours per year. Get your minimum viable hourly rate, day rate, quote-ready rate and take-home for any rate — no sign-up.">
+  <meta name="keywords" content="freelance rate calculator, freelance hourly rate calculator, how to set freelance rates, hourly rate calculator, freelance pricing calculator, billable hours calculator, self-employment tax calculator, day rate calculator, target income calculator, contractor rate calculator">
+  <meta name="author" content="RateLadder">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="mgAqCzNkf-Hafx-MFRhesnmiX5JUXHTx2pTtI01GIb0" />
+  <link rel="canonical" href="https://koreansumilim.github.io/freelance-rate-calc/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RateLadder — Freelance Rate Calculator">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Freelance Hourly Rate Calculator (2026) — Reverse Your Target Income into Your True Rate">
+  <meta property="og:description" content="Work backwards from your target take-home: taxes, expenses, profit buffer and real billable hours → your minimum viable hourly rate and quote-ready rate.">
+  <meta property="og:url" content="https://koreansumilim.github.io/freelance-rate-calc/">
+  <meta property="og:image" content="https://koreansumilim.github.io/freelance-rate-calc/previews/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="RateLadder — Freelance Hourly Rate Calculator">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Freelance Hourly Rate Calculator (2026) — RateLadder">
+  <meta name="twitter:description" content="Turn your target take-home income into a real freelance hourly rate. Taxes, expenses, buffers and billable hours included.">
+  <meta name="twitter:image" content="https://koreansumilim.github.io/freelance-rate-calc/previews/og.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%236E63E8'/%3E%3Cpath d='M16 44h8V30h-8zM28 44h8V22h-8zM40 44h8V14h-8z' fill='%23FFFFFF'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do I calculate my freelance hourly rate?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Start from the annual take-home pay you need, divide by (1 − your effective tax rate) to get the pre-tax profit you need, add business expenses, then divide by (1 − your profit buffer %). Finally divide that revenue target by your real billable hours per year (billable hours per week × weeks worked). For example, a $70,000 take-home target with a 25% tax rate, $6,000 of expenses, a 15% buffer and 1,200 billable hours (25 hrs/week × 48 weeks) gives about $116,863 of revenue and a minimum rate of $98/hr."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What tax rate should freelancers use in the calculator?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Use your expected effective tax rate on profit — the average share of profit you actually pay, not your top marginal bracket. For US freelancers this usually includes 15.3% self-employment tax (12.4% Social Security on earnings up to $184,500 in 2026 plus 2.9% Medicare) on top of federal and state income tax. Many freelancers reserve 25–30% as a starting estimate; check your own bracket or ask a tax professional."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How many billable hours should I assume per week?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Only count hours you can actually invoice. Freelancers also spend time on client acquisition, proposals, admin, bookkeeping and learning. A common starting point for a full-time freelancer is 20–30 billable hours per week out of a 40-hour work week, and 44–48 working weeks per year once holidays and time off are removed."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why add a profit buffer to my rate?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A buffer (10–20% is common) covers slow months, late payments, software price rises, equipment replacement and retirement savings. It is not extra profit you spend today — it is the margin that keeps the business stable between projects."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the difference between my minimum rate and a quote-ready rate?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The minimum viable rate is the lowest whole-unit rate that hits your income target. The quote-ready rate rounds that up to the next multiple of 5 (or 10) so proposals look clean and give you a small cushion for scope changes. Never quote below the minimum rate."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I convert my hourly rate to a day rate or project price?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A standard day rate is 8 × your hourly rate, but many freelancers charge 7 billable hours per day to leave room for admin and breaks. For fixed-price projects, estimate the hours honestly, multiply by your quote-ready rate, then add 10–20% for scope risk and revision rounds."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Should business expenses be counted before or after tax?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Expenses come out of revenue before tax: revenue minus expenses is your taxable profit. The calculator therefore adds your annual business expenses to the pre-tax profit you need, then applies your tax rate only to profit. Typical freelancer expenses include software subscriptions, insurance, equipment, accounting fees, marketing and a share of home internet and phone."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "My rate looks too high compared with salaried pay. Is something wrong?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A freelance rate is usually well above the equivalent salary's hourly wage because it must cover employer-paid benefits, holidays, sick days, unpaid admin time, taxes, equipment and the risk of gaps between contracts. That is why dividing salary by 2,080 hours and adding a small margin almost always produces a rate that loses money."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does the calculator work outside the United States?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. The math is currency-agnostic and works for any country — pick your currency symbol and enter your own effective tax rate. Only the tax guidance mentions the US 15.3% self-employment tax; use your local tax rate instead if you are elsewhere."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is my data saved or sent anywhere?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Every calculation runs in your browser. Your inputs are never uploaded, and the calculator makes no external network requests. This tool is a planning aid, not tax or legal advice."
+        }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "RateLadder — Freelance Hourly Rate Calculator",
+    "url": "https://koreansumilim.github.io/freelance-rate-calc/",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "All",
+    "inLanguage": "en",
+    "description": "Free freelance hourly rate calculator that works backwards from a target take-home income, including taxes, business expenses, profit buffer and billable hours.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#calc">Skip to the calculator</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="RateLadder home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="30" height="30"><rect width="32" height="32" rx="9" fill="#6E63E8"/><path d="M8 22h4v-7H8zM14 22h4V11h-4zM20 22h4V7h-4z" fill="#FFFFFF"/></svg>
+        </span>
+        <span class="brand-text">Rate<strong>Ladder</strong></span>
+      </a>
+      <nav class="site-nav" aria-label="Page sections">
+        <a href="#calc">Calculator</a>
+        <a href="#how">How it works</a>
+        <a href="#benchmarks">Benchmarks</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============================== HERO ============================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Free tool · 2026 rates · No sign-up</p>
+          <h1 id="hero-title">Stop guessing your <span class="highlight">freelance rate.</span></h1>
+          <p class="hero-sub">Work backwards from the take-home pay you actually want. RateLadder accounts for taxes (including the 15.3% US self-employment tax), business expenses, a profit buffer and your <strong>real billable hours</strong> — then shows the lowest hourly rate that still pays you.</p>
+          <div class="hero-chips" aria-label="Features">
+            <span class="chip chip-violet">Reverse income target</span>
+            <span class="chip chip-mint">Tax + expenses + buffer</span>
+            <span class="chip chip-peach">Quote-ready rate</span>
+            <span class="chip chip-sky">100% in your browser</span>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#calc">Calculate my rate</a>
+            <a class="btn btn-ghost" href="#how">See the formula</a>
+          </div>
+        </div>
+        <aside class="hero-art" aria-label="Example result preview">
+          <div class="hero-card">
+            <p class="hero-card-eyebrow">Your minimum viable rate</p>
+            <p class="hero-card-rate"><span class="hero-card-cur">$</span>98<span class="hero-card-per">/hr</span></p>
+            <p class="hero-card-sub">for a $70,000 take-home · 1,200 billable hrs/yr</p>
+            <ul class="hero-card-list">
+              <li><span>Revenue target</span><strong>$116,863</strong></li>
+              <li><span>Tax reserve (25%)</span><strong>$23,333</strong></li>
+              <li><span>Expenses + buffer</span><strong>$23,529</strong></li>
+            </ul>
+            <div class="hero-bars" aria-hidden="true">
+              <span class="bar bar-take" style="width:60%"></span>
+              <span class="bar bar-tax" style="width:20%"></span>
+              <span class="bar bar-cost" style="width:20%"></span>
+            </div>
+            <div class="hero-legend" aria-hidden="true"><span>Take-home</span><span>Tax</span><span>Costs + buffer</span></div>
+          </div>
+          <span class="blob blob-a" aria-hidden="true"></span>
+          <span class="blob blob-b" aria-hidden="true"></span>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============================== CALCULATOR ============================== -->
+    <section id="calc" class="calc-section" aria-labelledby="calc-title">
+      <div class="container calc-grid">
+        <div class="calc-input-col">
+          <div class="card calc-form-card">
+            <div class="card-head">
+              <span class="step-badge">01</span>
+              <div>
+                <h2 id="calc-title">Your rate calculator</h2>
+                <p class="card-head-sub">Enter what you need to take home — we reverse it into an hourly rate.</p>
+              </div>
+            </div>
+
+            <div class="presets" role="group" aria-label="Quick presets">
+              <button type="button" class="preset" data-preset="starter">New freelancer</button>
+              <button type="button" class="preset" data-preset="default" aria-pressed="true">Established</button>
+              <button type="button" class="preset" data-preset="consultant">Consultant</button>
+            </div>
+
+            <form id="calc-form" novalidate>
+              <div class="field-row">
+                <div class="field">
+                  <label for="currency">Currency</label>
+                  <select id="currency" name="currency">
+                    <option value="USD" selected>USD — $</option>
+                    <option value="EUR">EUR — €</option>
+                    <option value="GBP">GBP — £</option>
+                    <option value="CAD">CAD — C$</option>
+                    <option value="AUD">AUD — A$</option>
+                    <option value="JPY">JPY — ¥</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="tax-rate">Effective tax rate <span class="unit">%</span></label>
+                  <input type="number" id="tax-rate" name="tax-rate" min="0" max="70" step="0.1" inputmode="decimal" value="25" autocomplete="off">
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="target-income">Target annual take-home <span class="unit" id="cur-unit-1">$</span></label>
+                <input type="number" id="target-income" name="target-income" min="0" step="500" inputmode="numeric" value="70000" autocomplete="off">
+                <p class="field-hint">What you want in your pocket after tax, per year.</p>
+                <div class="chips" role="group" aria-label="Quick target income">
+                  <button type="button" class="chip-btn" data-target="40000">40k</button>
+                  <button type="button" class="chip-btn" data-target="60000">60k</button>
+                  <button type="button" class="chip-btn" data-target="70000">70k</button>
+                  <button type="button" class="chip-btn" data-target="100000">100k</button>
+                  <button type="button" class="chip-btn" data-target="150000">150k</button>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="expenses">Business expenses per year <span class="unit" id="cur-unit-2">$</span></label>
+                <input type="number" id="expenses" name="expenses" min="0" step="100" inputmode="numeric" value="6000" autocomplete="off">
+                <p class="field-hint">Software, insurance, equipment, accounting, ads, home office share.</p>
+              </div>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="billable-hours">Billable hours per week <span class="unit">hrs</span></label>
+                  <input type="number" id="billable-hours" name="billable-hours" min="1" max="80" step="1" inputmode="numeric" value="25" autocomplete="off">
+                  <p class="field-hint">Hours you can invoice — not total work hours.</p>
+                </div>
+                <div class="field">
+                  <label for="weeks">Weeks worked per year <span class="unit">wks</span></label>
+                  <input type="number" id="weeks" name="weeks" min="1" max="52" step="1" inputmode="numeric" value="48" autocomplete="off">
+                  <p class="field-hint">52 minus holidays, vacation and slow weeks.</p>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="buffer">Profit buffer <span class="unit">%</span></label>
+                <input type="number" id="buffer" name="buffer" min="0" max="50" step="1" inputmode="numeric" value="15" autocomplete="off">
+                <p class="field-hint">Cushion for slow months, late payments and reinvestment (10–20% typical).</p>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary" id="calc-submit">Calculate my rate</button>
+                <button type="button" class="btn btn-ghost" id="calc-reset">Reset to example</button>
+              </div>
+            </form>
+            <p class="form-footnote">Everything is calculated in your browser — nothing is uploaded.</p>
+          </div>
+
+          <!-- Recommended (monetization) card — native, palette-matched tip card -->
+          <div id="promo-slot" class="promo-slot" data-slot-state="off" hidden></div>
+        </div>
+
+        <div class="result-col" id="result">
+          <div class="result-card card" id="result-card" aria-live="polite">
+            <div class="result-top">
+              <p class="result-eyebrow">Your minimum viable rate</p>
+              <div class="result-rate" id="rate-value" data-rate="0">$0<span>/hr</span></div>
+              <p class="result-sub" id="rate-sub">Enter your numbers to see your rate.</p>
+              <div class="result-badges" id="result-badges"></div>
+            </div>
+            <dl class="breakdown" id="breakdown"></dl>
+            <div class="result-grid" id="result-grid"></div>
+            <div class="result-note" id="result-note">Quote at or above this rate. The quote-ready rate rounds up to a clean number.</div>
+            <div class="result-actions">
+              <button type="button" class="btn btn-soft" id="copy-result">Copy summary</button>
+              <button type="button" class="btn btn-soft" id="copy-link">Copy link</button>
+            </div>
+          </div>
+
+          <div class="card reverse-card" id="reverse-card">
+            <div class="card-head card-head-sm">
+              <span class="step-badge step-badge-mint">02</span>
+              <div>
+                <h3>Reverse check: what does a rate pay you?</h3>
+                <p class="card-head-sub">Paste a rate you are considering and see the take-home it produces.</p>
+              </div>
+            </div>
+            <div class="reverse-row">
+              <div class="field">
+                <label for="check-rate">Hourly rate <span class="unit" id="cur-unit-3">$</span></label>
+                <input type="number" id="check-rate" min="0" step="1" inputmode="numeric" value="100" autocomplete="off">
+              </div>
+              <div class="reverse-out" aria-live="polite">
+                <p class="reverse-label">Estimated annual take-home</p>
+                <p class="reverse-value" id="reverse-takehome" data-amount="0">$0</p>
+                <p class="reverse-note" id="reverse-note"></p>
+              </div>
+            </div>
+          </div>
+
+          <aside class="tip-card card" aria-label="Pricing tips">
+            <h3>Pricing rules that save freelancers</h3>
+            <ul>
+              <li><strong>Never quote below your minimum rate.</strong> Saying no to a low-budget project protects your calendar for better ones.</li>
+              <li><strong>Billable ≠ working hours.</strong> Admin, proposals and learning are unpaid — that is why your rate is higher than a salary wage.</li>
+              <li><strong>Round up, not down.</strong> A quote-ready rate covers scope creep and currency or fee surprises.</li>
+              <li><strong>Raise rates on new clients first.</strong> Keep existing contracts for one renewal cycle, then adjust.</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== HOW IT WORKS ============================== -->
+    <section id="how" class="how-section" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">The math, in plain English</p>
+          <h2 id="how-title">How your freelance rate is calculated</h2>
+          <p class="section-desc">Four steps turn a take-home target into an hourly rate you can defend in a proposal.</p>
+        </div>
+
+        <div class="formula-card card">
+          <code class="formula-line">Hourly rate = (Take-home ÷ (1 − tax rate) + Expenses) ÷ (1 − buffer) ÷ (Billable hrs/week × Weeks worked)</code>
+          <p class="formula-example" id="formula-example">Example: ($70,000 ÷ 0.75 + $6,000) ÷ 0.85 ÷ (25 × 48) = $97.39 → <strong>$98/hr</strong></p>
+        </div>
+
+        <div class="how-grid">
+          <article class="how-card card">
+            <span class="how-num">1</span>
+            <h3>Start from take-home</h3>
+            <p>Your target is after-tax money in your pocket. Divide by (1 − effective tax rate) to find the pre-tax profit your business needs. For US freelancers an effective rate of 25–30% usually covers 15.3% self-employment tax plus federal and state income tax.</p>
+          </article>
+          <article class="how-card card">
+            <span class="how-num">2</span>
+            <h3>Add business expenses</h3>
+            <p>Software, insurance, hardware, accounting, marketing, coworking and a home-office share come out of revenue before tax. Add them to the pre-tax profit you need so clients — not you — fund the tools your work requires.</p>
+          </article>
+          <article class="how-card card">
+            <span class="how-num">3</span>
+            <h3>Add a profit buffer</h3>
+            <p>Divide by (1 − buffer) to add margin on top. A 10–20% buffer absorbs slow months, late payers, price rises and retirement saving. It is the difference between a wage and a business.</p>
+          </article>
+          <article class="how-card card">
+            <span class="how-num">4</span>
+            <h3>Divide by real billable hours</h3>
+            <p>Only hours you can invoice count. If you work 40 hours but bill 25, the other 15 hours (client acquisition, admin, learning) are already priced into your rate. Multiply billable hours per week by weeks worked per year.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== BENCHMARKS ============================== -->
+    <section id="benchmarks" class="benchmarks-section" aria-labelledby="benchmarks-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">Reality check</p>
+          <h2 id="benchmarks-title">Freelance rate benchmarks (2026)</h2>
+          <p class="section-desc">Market averages are a sanity check, not a target — your income goal and billable hours decide your floor.</p>
+        </div>
+        <div class="bench-grid">
+          <div class="bench-card card">
+            <p class="bench-kicker">United States · all freelance</p>
+            <p class="bench-num">$47.71<span>/hr</span></p>
+            <p class="bench-desc">Average US freelance hourly rate reported for 2026, with most rates between $24 and $62 (ZipRecruiter data compiled by Clockify).</p>
+          </div>
+          <div class="bench-card card">
+            <p class="bench-kicker">DACH region · survey</p>
+            <p class="bench-num">€103<span>/hr</span></p>
+            <p class="bench-desc">Average hourly rate across 5,412 freelancers in Germany, Austria and Switzerland (Freelancer Study 2026, freelancermap).</p>
+          </div>
+          <div class="bench-card card">
+            <p class="bench-kicker">Working week</p>
+            <p class="bench-num">42<span>hrs</span></p>
+            <p class="bench-desc">Average weekly working time in the same study — and a large share of it is non-billable admin, acquisition and self-marketing.</p>
+          </div>
+          <div class="bench-card card">
+            <p class="bench-kicker">US self-employment tax</p>
+            <p class="bench-num">15.3<span>%</span></p>
+            <p class="bench-desc">12.4% Social Security (on the first $184,500 of combined earnings in 2026) + 2.9% Medicare. Income tax comes on top (IRS).</p>
+          </div>
+        </div>
+        <p class="bench-foot">Benchmarks are shown for context only; currencies and cost of living differ by market. Source links are listed at the bottom of the page.</p>
+      </div>
+    </section>
+
+    <!-- ============================== GUIDE ============================== -->
+    <section id="guide" class="guide-section" aria-labelledby="guide-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">Before you send the quote</p>
+          <h2 id="guide-title">Four mistakes that make freelance rates too low</h2>
+        </div>
+        <div class="guide-grid">
+          <article class="guide-card card">
+            <h3>1. Dividing salary by 2,080 hours</h3>
+            <p>A $60,000 salary is not $28.85/hr for a freelancer. You must also fund holidays, sick days, health insurance, retirement, equipment, unpaid admin time and gaps between contracts — and your employer's half of payroll taxes.</p>
+            <p class="guide-small">Rule of thumb: a full-time freelance rate usually needs to be 1.5–2.5× the equivalent salaried hourly wage to match the same lifestyle.</p>
+          </article>
+          <article class="guide-card card">
+            <h3>2. Counting every working hour as billable</h3>
+            <p>Client acquisition, proposals, invoicing, bookkeeping and learning are real work but rarely invoiced. In freelancer surveys a large slice of the week is non-billable. Budget 20–30 billable hours a week for a full-time practice.</p>
+          </article>
+          <article class="guide-card card">
+            <h3>3. Forgetting the self-employment tax</h3>
+            <p>US freelancers pay 15.3% self-employment tax on top of income tax (Social Security 12.4% up to $184,500 in 2026 + Medicare 2.9%). Half of it is deductible for income tax — your accountant can confirm your effective rate.</p>
+          </article>
+          <article class="guide-card card">
+            <h3>4. Quoting the minimum as the final price</h3>
+            <p>Your minimum rate is a floor, not a target. Round up to a quote-ready number, charge a day rate for short engagements, and price fixed projects with a 10–20% scope buffer.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== FAQ ============================== -->
+    <section id="faq" class="faq-section" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">Freelance rate FAQ</p>
+          <h2 id="faq-title">Questions about setting your rate</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>How do I calculate my freelance hourly rate?</summary>
+            <p>Start from the annual take-home pay you need, divide by (1 − your effective tax rate) to get the pre-tax profit you need, add business expenses, then divide by (1 − your profit buffer %). Finally divide that revenue target by your real billable hours per year (billable hours per week × weeks worked). For example, a $70,000 take-home target with a 25% tax rate, $6,000 of expenses, a 15% buffer and 1,200 billable hours (25 hrs/week × 48 weeks) gives about $116,863 of revenue and a minimum rate of $98/hr.</p>
+          </details>
+          <details>
+            <summary>What tax rate should freelancers use in the calculator?</summary>
+            <p>Use your expected effective tax rate on profit — the average share of profit you actually pay, not your top marginal bracket. For US freelancers this usually includes 15.3% self-employment tax (12.4% Social Security on earnings up to $184,500 in 2026 plus 2.9% Medicare) on top of federal and state income tax. Many freelancers reserve 25–30% as a starting estimate; check your own bracket or ask a tax professional.</p>
+          </details>
+          <details>
+            <summary>How many billable hours should I assume per week?</summary>
+            <p>Only count hours you can actually invoice. Freelancers also spend time on client acquisition, proposals, admin, bookkeeping and learning. A common starting point for a full-time freelancer is 20–30 billable hours per week out of a 40-hour work week, and 44–48 working weeks per year once holidays and time off are removed.</p>
+          </details>
+          <details>
+            <summary>Why add a profit buffer to my rate?</summary>
+            <p>A buffer (10–20% is common) covers slow months, late payments, software price rises, equipment replacement and retirement savings. It is not extra profit you spend today — it is the margin that keeps the business stable between projects.</p>
+          </details>
+          <details>
+            <summary>What is the difference between my minimum rate and a quote-ready rate?</summary>
+            <p>The minimum viable rate is the lowest whole-unit rate that hits your income target. The quote-ready rate rounds that up to the next multiple of 5 (or 10) so proposals look clean and give you a small cushion for scope changes. Never quote below the minimum rate.</p>
+          </details>
+          <details>
+            <summary>How do I convert my hourly rate to a day rate or project price?</summary>
+            <p>A standard day rate is 8 × your hourly rate, but many freelancers charge 7 billable hours per day to leave room for admin and breaks. For fixed-price projects, estimate the hours honestly, multiply by your quote-ready rate, then add 10–20% for scope risk and revision rounds.</p>
+          </details>
+          <details>
+            <summary>Should business expenses be counted before or after tax?</summary>
+            <p>Expenses come out of revenue before tax: revenue minus expenses is your taxable profit. The calculator therefore adds your annual business expenses to the pre-tax profit you need, then applies your tax rate only to profit. Typical freelancer expenses include software subscriptions, insurance, equipment, accounting fees, marketing and a share of home internet and phone.</p>
+          </details>
+          <details>
+            <summary>My rate looks too high compared with salaried pay. Is something wrong?</summary>
+            <p>A freelance rate is usually well above the equivalent salary's hourly wage because it must cover employer-paid benefits, holidays, sick days, unpaid admin time, taxes, equipment and the risk of gaps between contracts. That is why dividing salary by 2,080 hours and adding a small margin almost always produces a rate that loses money.</p>
+          </details>
+          <details>
+            <summary>Does the calculator work outside the United States?</summary>
+            <p>Yes. The math is currency-agnostic and works for any country — pick your currency symbol and enter your own effective tax rate. Only the tax guidance mentions the US 15.3% self-employment tax; use your local tax rate instead if you are elsewhere.</p>
+          </details>
+          <details>
+            <summary>Is my data saved or sent anywhere?</summary>
+            <p>No. Every calculation runs in your browser. Your inputs are never uploaded, and the calculator makes no external network requests. This tool is a planning aid, not tax or legal advice.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== SOURCES ============================== -->
+    <section id="sources" class="sources-section" aria-labelledby="sources-title">
+      <div class="container">
+        <h2 id="sources-title">Sources &amp; further reading</h2>
+        <div class="source-grid">
+          <a class="source-link card" href="https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes" target="_blank" rel="noopener">
+            <span class="source-kicker">IRS</span>
+            <strong>Self-employment tax (Social Security and Medicare taxes)</strong>
+            <span>15.3% rate; 2026 Social Security wage base $184,500</span>
+          </a>
+          <a class="source-link card" href="https://www.irs.gov/businesses/small-businesses-self-employed/deducting-business-expenses" target="_blank" rel="noopener">
+            <span class="source-kicker">IRS</span>
+            <strong>Deducting business expenses</strong>
+            <span>Which freelancer costs come out before tax</span>
+          </a>
+          <a class="source-link card" href="https://clockify.me/average-hourly-rates" target="_blank" rel="noopener">
+            <span class="source-kicker">Benchmark</span>
+            <strong>Average hourly rates for 2026</strong>
+            <span>US freelance average $47.71/hr, range $24–$62</span>
+          </a>
+          <a class="source-link card" href="https://freelancing.eu/news/freelancer-study-2026-report/" target="_blank" rel="noopener">
+            <span class="source-kicker">Survey</span>
+            <strong>Freelancer Study 2026 (DACH)</strong>
+            <span>5,412 freelancers · average €103/hr · 42-hour week</span>
+          </a>
+        </div>
+        <p class="sources-foot">Related free tools: <a href="https://koreansumilim.github.io/etsy-profit-calculator/" target="_blank" rel="noopener">Etsy Fee &amp; Profit Calculator</a> · <a href="https://koreansumilim.github.io/seller-tool-hub/" target="_blank" rel="noopener">SellerStack Lab — seller AI &amp; SaaS comparison</a></p>
+
+        <div class="disclaimer card" id="disclaimer">
+          <h3>Disclaimer</h3>
+          <p>RateLadder is a free planning calculator. The results are estimates based on the numbers you enter and are not tax, legal or financial advice. Tax rules, exchange rates and market rates change — confirm your own rates and tax obligations with a qualified professional before quoting or filing. Benchmark figures are third-party averages shown for context only.</p>
+          <p class="disclaimer-meta">Last checked 2026-12-21 · US self-employment tax 15.3% (2026 wage base $184,500) · USD default currency</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">RateLadder</p>
+        <p class="footer-desc">Freelance Hourly Rate Calculator · Free web tool · 2026</p>
+      </div>
+      <div class="footer-meta">
+        <a href="#calc">Calculator</a>
+        <a href="#how">How it works</a>
+        <a href="#faq">FAQ</a>
+        <a href="#sources">Sources</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
